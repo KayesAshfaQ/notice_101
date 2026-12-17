@@ -1,0 +1,130 @@
+{
+  "server_time": "2026-12-16T12:00:00+06:00",
+  "notices": [
+    {
+      "id": "n_001",
+      "category": "classes",
+      "title_en": "Class rescheduled",
+      "title_bn": "ক্লাসের সময় পরিবর্তন",
+      "body_en": "Tomorrow's Math class moves from 4 PM to 5 PM.",
+      "body_bn": "আগামীকালের গণিত ক্লাস বিকাল ৪টার বদলে ৫টায় হবে।",
+      "published_at": "2026-12-15T09:45:00+06:00",
+      "is_read": false
+    },
+    {
+      "id": "n_002",
+      "category": "general",
+      "title_en": "Holiday notice",
+      "title_bn": "ছুটির বিজ্ঞপ্তি",
+      "body_en": "Classes will be off on Monday for the national holiday.",
+      "body_bn": "জাতীয় ছুটির কারণে সোমবার ক্লাস বন্ধ থাকবে।",
+      "published_at": "2026-12-14T11:59:59+06:00",
+      "is_read": true
+    },
+    {
+      "id": "n_003",
+      "category": "exams",
+      "title_en": "Exam reminder",
+      "title_bn": "পরীক্ষার অনুস্মারক",
+      "body_en": "Model Test 2 starts tomorrow at 10 AM. Be ready 10 minutes early.",
+      "body_bn": "মডেল টেস্ট ২ আগামীকাল সকাল ১০টায় শুরু হবে। ১০ মিনিট আগে প্রস্তুত থাকুন।",
+      "published_at": "2026-12-14T16:00:01+06:00",
+      "is_read": false
+    },
+    {
+      "id": "n_004",
+      "category": "general",
+      "title_en": "App update available",
+      "title_bn": "অ্যাপের নতুন সংস্করণ এসেছে",
+      "body_en": "Update the app to get the latest fixes and features.",
+      "body_bn": "সর্বশেষ ফিক্স ও ফিচার পেতে অ্যাপ আপডেট করুন।",
+      "published_at": "2026-12-13T17:30:00+06:00",
+      "is_read": true
+    },
+    {
+      "id": "n_005",
+      "category": "classes",
+      "title_en": "Live class recording available",
+      "title_bn": "লাইভ ক্লাসের রেকর্ডিং পাওয়া যাচ্ছে",
+      "body_en": "Yesterday's English class recording is now available.",
+      "body_bn": "গতকালের ইংরেজি ক্লাসের রেকর্ডিং এখন পাওয়া যাচ্ছে।",
+      "published_at": "2026-12-12T19:00:00+06:00",
+      "is_read": true,
+      "link": "https://school.example.edu/recordings/english-class.mp4"
+    },
+    {
+      "id": "n_006",
+      "category": "exams",
+      "title_en": "Exam routine published",
+      "title_bn": "পরীক্ষার রুটিন প্রকাশিত",
+      "body_en": "The mid-term exam routine is out. Check the dates and rooms, then plan your revision.",
+      "body_bn": "মিড-টার্ম পরীক্ষার রুটিন প্রকাশিত হয়েছে। তারিখ ও কক্ষ দেখে পড়ার পরিকল্পনা করুন।",
+      "published_at": "2026-12-16T10:00:00+06:00",
+      "is_read": false,
+      "link": "https://school.example.edu/exams/mid-term-routine.pdf"
+    },
+    {
+      "id": "n_007",
+      "category": "classes",
+      "title_en": "New live class added",
+      "title_bn": "নতুন লাইভ ক্লাস যোগ হয়েছে",
+      "body_en": "A new live Physics class has been added on Thursday at 6 PM.",
+      "body_bn": "বৃহস্পতিবার সন্ধ্যা ৬টায় একটি নতুন পদার্থবিজ্ঞান লাইভ ক্লাস যোগ হয়েছে।",
+      "published_at": "2026-12-15T18:00:00+06:00",
+      "is_read": false,
+      "link": "https://school.example.edu/live/physics"
+    },
+    {
+      "id": "n_008",
+      "category": "general",
+      "title_en": "Fee reminder",
+      "title_bn": "ফি স্মারক",
+      "body_en": "Term fees are due by the end of this week. Please pay at the accounts office.",
+      "body_bn": "এই সপ্তাহের মধ্যে টার্মের ফি পরিশোধ করুন। হিসাব বিভাগে টাকা জমা দিন।",
+      "published_at": "2026-12-13T09:00:00+06:00",
+      "is_read": true
+    },
+    {
+      "id": "n_009",
+      "category": "exams",
+      "title_en": "Result published",
+      "title_bn": "ফলাফল প্রকাশিত",
+      "body_en": "Model Test 1 results are now available on the student portal.",
+      "body_bn": "মডেল টেস্ট ১-এর ফলাফল এখন স্টুডেন্ট পোর্টালে পাওয়া যাচ্ছে।",
+      "published_at": "2026-12-11T14:00:00+06:00",
+      "is_read": false,
+      "link": "https://school.example.edu/portal/results"
+    },
+    {
+      "id": "n_010",
+      "category": "general",
+      "title_en": "Library hours extended",
+      "title_bn": "লাইব্রেরির সময় বাড়ানো হয়েছে",
+      "body_en": "The library will stay open until 8 PM during exam week.",
+      "body_bn": "পরীক্ষার সপ্তাহে লাইব্রেরি রাত ৮টা পর্যন্ত খোলা থাকবে।",
+      "published_at": "2026-12-10T08:30:00+06:00",
+      "is_read": false
+    },
+    {
+      "id": "n_011",
+      "category": "classes",
+      "title_en": "Science lab guidelines",
+      "title_bn": "বিজ্ঞান ল্যাবের নির্দেশিকা",
+      "body_en": "Read the lab safety guidelines before your next practical class.",
+      "body_bn": "পরবর্তী ব্যবহারিক ক্লাসের আগে ল্যাব নিরাপত্তা নির্দেশিকা পড়ে নিন।",
+      "published_at": "2026-12-09T13:15:00+06:00",
+      "is_read": true,
+      "link": "https://school.example.edu/labs/safety-guidelines.pdf"
+    },
+    {
+      "id": "n_012",
+      "category": "exams",
+      "title_en": "Practical exam booking open",
+      "title_bn": "ব্যবহারিক পরীক্ষার স্লট বুকিং শুরু",
+      "body_en": "Book your practical exam slot before Friday.",
+      "body_bn": "শুক্রবারের আগে আপনার ব্যবহারিক পরীক্ষার স্লট বুক করুন।",
+      "published_at": "2026-12-08T10:00:00+06:00",
+      "is_read": false
+    }
+  ]
+}

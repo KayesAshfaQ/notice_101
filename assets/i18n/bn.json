@@ -1,0 +1,80 @@
+{
+  "app": { "title": "নোটিস ১০১" },
+  "notices": {
+    "title": "নোটিস",
+    "mark_all_read": "সব পড়া হয়েছে",
+    "new": "নতুন",
+    "settings": "সেটিংস",
+    "unread_badge": "{}টি অপঠিত"
+  },
+  "filters": {
+    "all": "সব",
+    "unread": "অপঠিত",
+    "exams": "পরীক্ষা",
+    "classes": "ক্লাস",
+    "general": "সাধারণ"
+  },
+  "category": {
+    "exams": "পরীক্ষা",
+    "classes": "ক্লাস",
+    "general": "সাধারণ"
+  },
+  "time": {
+    "just_now": "এইমাত্র",
+    "min_ago": "{} মিনিট আগে",
+    "h_ago": "{} ঘণ্টা আগে",
+    "yesterday": "গতকাল",
+    "mon": "সোম",
+    "tue": "মঙ্গল",
+    "wed": "বুধ",
+    "thu": "বৃহ",
+    "fri": "শুক্র",
+    "sat": "শনি",
+    "sun": "রবি"
+  },
+  "empty": {
+    "title": "এখনও কোনো নোটিস নেই",
+    "message": "আপনার স্কুলের নতুন নোটিস এখানে দেখা যাবে",
+    "caught_up_title": "সব দেখা হয়ে গেছে",
+    "caught_up_message": "এই মুহূর্তে কোনো অপঠিত নোটিস নেই",
+    "category_title": "এখানে কিছু নেই",
+    "category_message": "এই বিভাগে কোনো নোটিস নেই"
+  },
+  "error": {
+    "title": "নোটিস লোড করা যায়নি",
+    "message": "ইন্টারনেট সংযোগ দেখে আবার চেষ্টা করুন।",
+    "retry": "আবার চেষ্টা করুন"
+  },
+  "feedback": {
+    "save_failed": "পড়া হয়েছে হিসেবে চিহ্নিত করা যায়নি",
+    "save_failed_unread": "অপঠিত হিসেবে চিহ্নিত করা যায়নি",
+    "mark_all_failed": "সব পড়া হয়েছে হিসেবে চিহ্নিত করা যায়নি",
+    "refresh_failed": "নোটিস রিফ্রেশ করা যায়নি",
+    "marked_read": "পড়া হয়েছে হিসেবে চিহ্নিত",
+    "marked_unread": "অপঠিত হিসেবে চিহ্নিত",
+    "retry": "আবার চেষ্টা",
+    "undo": "ফিরিয়ে আনুন"
+  },
+  "swipe": {
+    "mark_read": "পড়া হয়েছে",
+    "mark_unread": "অপঠিত করুন"
+  },
+  "attachment": {
+    "title": "সংযুক্তি",
+    "copy": "লিংক কপি করুন",
+    "copied": "লিংক কপি হয়েছে"
+  },
+  "settings": {
+    "language": "ভাষা",
+    "lang_en": "English",
+    "lang_bn": "বাংলা",
+    "theme": "থিম",
+    "theme_system": "সিস্টেম",
+    "theme_light": "লাইট",
+    "theme_dark": "ডার্ক"
+  },
+  "a11y": {
+    "unread": "অপঠিত",
+    "read": "পঠিত"
+  }
+}
